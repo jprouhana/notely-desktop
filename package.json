@@ -1,0 +1,16 @@
+{
+  "name": "notely",
+  "productName": "notely",
+  "version": "2.0.0",
+  "description": "Electron reader for notely docs — real fonts, KaTeX math, PDF export",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.2.0"
+  },
+  "dependencies": {
+    "katex": "^0.16.11"
+  }
+}

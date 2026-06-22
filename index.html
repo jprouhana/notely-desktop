@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="node_modules/katex/dist/katex.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="progress"></div>
+    <div id="bar">
+      <button id="tocBtn" title="outline (o)">☰</button>
+      <select id="docSel" title="switch document"></select>
+      <input id="search" type="text" placeholder="find…  (Enter / Esc)" />
+      <span class="grow"></span>
+      <label>theme <select id="themeSel"></select></label>
+      <label>font <select id="fontSel"></select></label>
+      <span class="grp"><button id="sizeDn" title="smaller">A−</button><button id="sizeUp" title="larger">A+</button></span>
+      <button id="widthBtn" title="page width (w)">↔</button>
+      <button id="paperBtn" title="ruled paper (p)">¶</button>
+      <button id="pdfBtn" title="export PDF (⌘E)">PDF</button>
+      <button id="helpBtn" title="shortcuts (?)">?</button>
+    </div>
+    <aside id="sidebar"></aside>
+    <div id="canvas"><article id="page"></article></div>
+    <div id="status"></div>
+    <div id="toast"></div>
+    <div id="help" class="hidden">
+      <div class="help-card">
+        <h3>notely — shortcuts</h3>
+        <table>
+          <tr><td>o</td><td>toggle outline sidebar</td></tr>
+          <tr><td>t / f</td><td>cycle theme / font</td></tr>
+          <tr><td>+ / −</td><td>font size</td></tr>
+          <tr><td>w</td><td>page width — narrow / wide / wider / full</td></tr>
+          <tr><td>p</td><td>toggle ruled paper</td></tr>
+          <tr><td>{ / }</td><td>prev / next section</td></tr>
+          <tr><td>⌘F / /</td><td>find in doc · Enter next · Esc close</td></tr>
+          <tr><td>⌘E</td><td>export PDF to Desktop</td></tr>
+          <tr><td>j / k / g / G</td><td>scroll down / up / top / bottom</td></tr>
+          <tr><td>[ / ]</td><td>prev / next doc</td></tr>
+          <tr><td>? </td><td>this help · Esc closes · q quits</td></tr>
+        </table>
+      </div>
+    </div>
+    <script src="node_modules/katex/dist/katex.min.js"></script>
+    <script src="node_modules/katex/dist/contrib/auto-render.min.js"></script>
+    <script src="render.js"></script>
+  </body>
+</html>
