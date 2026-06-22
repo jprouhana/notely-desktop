@@ -8,9 +8,13 @@ proportional fonts**, **KaTeX math**, switchable themes, find-in-page, and one-c
 > The `notely` CLI and its markdown store are unchanged — this is just a nicer window
 > to read (and export) the same docs.
 
+![notely desktop — an outline-method doc with serif typography, theme + font controls, and PDF export](assets/screenshot.png)
+
 ## Features
 - **Real typography** — 31 bundled typefaces (serif, sans, and mono families), pick
   per-doc; proportional text instead of the terminal's monospace.
+- **Outline + Markdown** — the outline method (Roman → letter → number → roman by
+  indent) plus headers, tables, code fences, blockquotes, and a TOC sidebar.
 - **KaTeX math** — inline `$...$` and display `$$...$$` rendered properly.
 - **Themes** — `ivory`, `paper`, `latte`, `nord`, `mocha`, `gruvbox`, `solarized`,
   `dracula`, `dark`.
